@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\belob\\Desktop\\\u041C\u0435\u0442\u043E\u0434\u044B \u0432\u044B\u0447\u0438\u0441\u043B\u0435\u043D\u0438\u0439\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C9813212-C495-4AF6-8132-C6399CBB39EC}|\u0417\u0430\u0434\u0430\u043D\u0438\u0435 1\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 1.vcxproj|C:\\Users\\belob\\Desktop\\\u041C\u0435\u0442\u043E\u0434\u044B \u0432\u044B\u0447\u0438\u0441\u043B\u0435\u043D\u0438\u0439\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 1\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 1\\interface.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C9813212-C495-4AF6-8132-C6399CBB39EC}|\u0417\u0430\u0434\u0430\u043D\u0438\u0435 1\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 1.vcxproj|solutionrelative:\u0417\u0430\u0434\u0430\u043D\u0438\u0435 1\\interface.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9813212-C495-4AF6-8132-C6399CBB39EC}|\u0417\u0430\u0434\u0430\u043D\u0438\u0435 1\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 1.vcxproj|C:\\Users\\belob\\Desktop\\\u041C\u0435\u0442\u043E\u0434\u044B \u0432\u044B\u0447\u0438\u0441\u043B\u0435\u043D\u0438\u0439\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 1\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 1\\computations.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C9813212-C495-4AF6-8132-C6399CBB39EC}|\u0417\u0430\u0434\u0430\u043D\u0438\u0435 1\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 1.vcxproj|solutionrelative:\u0417\u0430\u0434\u0430\u043D\u0438\u0435 1\\computations.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "interface.cpp",
+              "DocumentMoniker": "C:\\Users\\belob\\Desktop\\\u041C\u0435\u0442\u043E\u0434\u044B \u0432\u044B\u0447\u0438\u0441\u043B\u0435\u043D\u0438\u0439\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 1\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 1\\interface.cpp",
+              "RelativeDocumentMoniker": "\u0417\u0430\u0434\u0430\u043D\u0438\u0435 1\\interface.cpp",
+              "ToolTip": "C:\\Users\\belob\\Desktop\\\u041C\u0435\u0442\u043E\u0434\u044B \u0432\u044B\u0447\u0438\u0441\u043B\u0435\u043D\u0438\u0439\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 1\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 1\\interface.cpp",
+              "RelativeToolTip": "\u0417\u0430\u0434\u0430\u043D\u0438\u0435 1\\interface.cpp",
+              "ViewState": "AQIAAAgBAAAAAAAAAAAAALYAAAAQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-04T20:09:12.451Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "computations.cpp",
+              "DocumentMoniker": "C:\\Users\\belob\\Desktop\\\u041C\u0435\u0442\u043E\u0434\u044B \u0432\u044B\u0447\u0438\u0441\u043B\u0435\u043D\u0438\u0439\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 1\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 1\\computations.cpp",
+              "RelativeDocumentMoniker": "\u0417\u0430\u0434\u0430\u043D\u0438\u0435 1\\computations.cpp",
+              "ToolTip": "C:\\Users\\belob\\Desktop\\\u041C\u0435\u0442\u043E\u0434\u044B \u0432\u044B\u0447\u0438\u0441\u043B\u0435\u043D\u0438\u0439\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 1\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 1\\computations.cpp",
+              "RelativeToolTip": "\u0417\u0430\u0434\u0430\u043D\u0438\u0435 1\\computations.cpp",
+              "ViewState": "AQIAAAYBAAAAAAAAAAAowCABAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-04T19:52:29.992Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

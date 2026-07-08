@@ -1,0 +1,4 @@
+﻿  Source.cpp
+C:\Users\belob\Desktop\Методы вычислений\Задание 2\Задание 2\Source.cpp(122,11): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\belob\Desktop\Методы вычислений\Задание 2\Задание 2\Source.cpp(147,11): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+  Задание 2.vcxproj -> C:\Users\belob\Desktop\Методы вычислений\Задание 2\x64\Debug\Задание 2.exe
